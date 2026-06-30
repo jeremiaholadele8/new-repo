@@ -13,7 +13,7 @@ I started my interest in Computer Science back in A levels in 2021 when I wanted
 My expectations for this bootcamp is:
 
 * To help me strengthen my core web development skills.
-* To make me enjoy coding again.
+* To make me enjoy writing coding again.
 * To get a new experience on Internship Coding.
 
 

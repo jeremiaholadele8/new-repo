@@ -1,11 +1,9 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+<header>    
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Task 2 Technical Documentation Engine</title>
-</head>
-<header>
     <h1>GIT CHEAT SHEET</h1>
 </header>
 <main>
@@ -217,15 +215,87 @@
     </section><br>
 
     <aside>
+        <h2 id="feedback-heading">Documentation Feedback</h2>
+
+        <form action="#" method="post">
+
+            <fieldset>
+            <legend>Share Your Feedback</legend>
+
+            <section>
+                <label for="fullName">Full Name</label>
+                <input
+                type="text"
+                id="fullName"
+                name="fullName"
+                required
+                pattern="[A-Za-z\s'-]{2,60}"
+                placeholder="Enter your full name">
+            </section><br>
+
+            <section>
+                <label for="email">Email Address</label>
+                <input
+                type="email"
+                id="email"
+                name="email"
+                required
+                placeholder="name@example.com">
+            </section><br>
+
+            <section>
+                <label for="docPage">Documentation Page</label>
+                <input
+                type="text"
+                id="docPage"
+                name="docPage"
+                required
+                pattern="[A-Za-z0-9\s/_-]{3,100}"
+                placeholder="e.g., Getting Started">
+            </section><br>
+
+            <section>
+                <label for="rating">Overall Rating</label>
+                <select id="rating" name="rating" required>
+                <option value="">Select a rating</option>
+                <option value="5">Excellent</option>
+                <option value="4">Good</option>
+                <option value="3">Average</option>
+                <option value="2">Poor</option>
+                <option value="1">Very Poor</option>
+                </select>
+            </section><br>
+
+            <section>
+                <label for="feedback">Feedback</label>
+                <textarea
+                id="feedback"
+                name="feedback"
+                rows="6"
+                required
+                minlength="20"
+                maxlength="1000"
+                placeholder="Tell us about your experience..."></textarea>
+            </section><br>
+
+            <button type="submit">Submit Feedback</button>
+
+            </fieldset>
+
+        </form>
+
+    </aside><br>
+
+    <aside>
         <nav>
         <h2>Additional Resources</h2>
         <p>If you want more advanced git commands,
-        <a href="https://medium.com/@morepravin1989/deep-dive-into-advanced-git-commands-4b3fb48c7fe3">click here</a></p>
+        <a href="https://medium.com/@morepravin1989/deep-sectione-into-advanced-git-commands-4b3fb48c7fe3">click here</a></p>
         <p>My Github is also here, username:
         <a href="https://github.com/jeremiaholadele8">jeremiaholadele8</a></p>
         </nav>
     </aside>
-
+    
     <footer>
         <p>© 2026 Jeremiah Oladele 300L Comp Sci</p>
     </footer>

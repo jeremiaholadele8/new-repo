@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<header>    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Task 2 Technical Documentation Engine</title>
+    <h1>GIT CHEAT SHEET</h1>
+</header>
+<main>
+    <section>
+        <h3>Setup</h3>
+        <p>Configuring user information used across all local repositories</p><br>
+        <article>
+            <code>git config --global user.name “[firstname lastname]”</code>
+            - set a name that is identifiable for credit when review version history
+        </article><br>
+        <article>
+            <code>git config --global user.email “[valid-email]”</code>
+            - set an email address that will be associated with each history marker
+        </article><br>
+        <article>
+            <code>git config --global color.ui auto</code>
+            - set automatic command line coloring for Git for easy reviewing
+        </article>
+    </section><br>
+
+    <section>
+        <h3>Setup & Initialization</h3>
+        <p>Configuring user information, initializing and cloning repositories</p><br>
+        <article>
+            <code>git init</code>
+            - initialize an existing directory as a Git repository
+        </article><br>
+        <article>
+            <code>git clone [url]</code>
+            - retrieve an entire repository from a hosted location via URL
+        </article>
+    </section><br>
+
+    <section>
+        <h3>Branch & Merge</h3>
+        <p>Isolating work in branches, changing context, and integrating changes</p>
+        <article>
+            <code>git branch</code>
+            - list your branches. a * will appear next to the currently active branch
+        </article>
+        <article>
+            <code>git branch [branch-name]</code>
+            - create a new branch at the current commit
+        </article>
+        <article>
+            <code>git checkout [branch-name]</code>
+            - switch to another branch and check it out into your working directory
+        </article>
+        <article>
+            <code>git merge [branch-name]</code>
+            - merge the specified branch’s history into the current one
+        </article>
+        <article>
+            <code>git log</code>
+            - show all commits in the current branch’s history
+        </article>    
+    </section><br>
+
+    <section>
+        <h3>Stage & Snapshot</h3>
+        <p>Working with snapshots and the Git staging area</p><br>
+        <article>
+            <code>git status</code>
+            - show modified files in working directory, staged for your next commit
+        </article><br>
+        <article>
+            <code>git add [file]</code>
+            - add a file to the staging area
+        </article><br>
+        <article>
+            <code>git reset [file]</code>
+            - remove a file from the staging area
+        </article><br>
+        <article>
+            <code>git diff</code>
+            - diff of what is changed but not staged
+        </article><br>
+        <article>
+            <code>git diff --staged</code>
+            - diff of what is staged but not committed
+        </article><br>
+        <article>
+            <code>git commit -m “[descriptive message]”</code>
+            - commit your staged content as a new commit snapshot
+        </article>
+    </section><br>
+
+    <section>
+        <h3>Share & Update</h3>
+        <p>Retrieving updates from another repository and updating local repos</p><br>
+        <article>
+            <code>git remote add [alias] [url]</code>
+            - add a git URL as an alias
+        </article><br>
+        <article>
+            <code>git fetch [alias]</code>
+            - fetch down all the branches from that Git remote
+        </article><br>
+        <article>
+            <code>git merge [alias]/[branch]</code>
+            - merge a remote branch into your current branch to bring it up to date
+        </article><br>
+        <article>
+            <code>git push [alias] [branch]</code>
+            - Transmit local branch commits to the remote repository branch
+        </article><br>
+        <article>
+            <code>git pull</code>
+            - fetch and merge any commits from the tracking remote branch
+        </article>    
+    </section><br>
+
+    <section>
+        <h3>Tracking Path Changes</h3>
+        <p>Versioning file removes and path changes</p><br>
+        <article>
+            <code>git rm [file]</code>
+            - delete the file from project and stage the removal for commit
+        </article><br>
+        <article>
+            <code>git mv [existing-path] [new-path]</code>
+            - change an existing file path and stage the move
+        </article><br>
+        <article>
+            <code>git log --stat -M</code>
+            - show all commit logs with indication of any paths that moved
+        </article>
+    </section><br>
+
+    <section>
+        <h3>Temporary Commits</h3>
+        <p>Temporarily store modified, tracked files in order to change branches</p><br>
+        <article>
+            <code>git stash</code>
+            - Save modified and staged changes
+        </article><br>
+        <article>
+            <code>git stash list</code>
+            - list stack-order of stashed file changes
+        </article><br>
+        <article>
+            <code>git stash pop</code>
+            - write working from top of stash stack
+        </article><br>
+        <article>
+            <code>git stash drop</code>
+            - discard the changes from top of stash stack
+        </article>
+    </section><br>
+
+    <section>
+        <h3>Rewrite History</h3>
+        <p>Rewriting branches, updating commits and clearing history</p><br>
+        <article>
+            <code>git rebase [branch]</code>
+            - apply any commits of current branch ahead of specified one
+        </article><br>
+        <article>
+            <code>git reset --hard [commit]</code>
+            - clear staging area, rewrite working tree from specified commit
+        </article>
+    </section><br>
+
+    <section>
+        <h3>Inspect & Compare</h3>
+        <p>Examining logs, diffs and object information</p><br>
+        <article>
+            <code>git log</code>
+            - show the commit history for the currently active branch
+        </article><br>
+        <article>
+            <code>git log branchB..branchA</code>
+            - show the commits on branchA that are not on branch
+        </article><br>
+        <article>
+            <code>git log --follow [file]</code>
+            - show the commits that changed file, even across renames
+        </article><br>
+        <article>
+            <code>git diff branchB...branchA</code>
+            - show the diff of what is in branchA that is not in branch
+        </article><br>
+        <article>
+            <code>git show [SHA]</code>
+            - show any object in Git in human-readable format
+        </article>
+    </section><br>
+
+    <section>
+        <h3>Ignoring Patterns</h3>
+        <p>Preventing unintentional staging or commiting of files</p><br>
+        <article>
+            <code>git config --global core.excludesfile [file]</code>
+            - system wide ignore pattern for all local repositories
+        </article><br>
+        <article>
+            <code>logs/</code>
+            - ignore logs directory
+        </article>
+        <article>
+            <code>*.notes</code>
+            - ignore all files with .notes extension
+        </article>
+        <article>
+            <code>pattern*/</code>
+            - ignore all directories starting with 'pattern'
+        </article>
+        <p>Save a file with desired patterns as .gitignore with either direct string matches or wildcard globs.</p>    
+    </section><br>
+
+    <aside>
+        <h2 id="feedback-heading">Documentation Feedback</h2>
+
+        <form action="#" method="post">
+
+            <fieldset>
+            <legend>Share Your Feedback</legend>
+
+            <section>
+                <label for="fullName">Full Name</label>
+                <input
+                type="text"
+                id="fullName"
+                name="fullName"
+                required
+                pattern="[A-Za-z\s'-]{2,60}"
+                placeholder="Enter your full name">
+            </section><br>
+
+            <section>
+                <label for="email">Email Address</label>
+                <input
+                type="email"
+                id="email"
+                name="email"
+                required
+                placeholder="name@example.com">
+            </section><br>
+
+            <section>
+                <label for="docPage">Documentation Page</label>
+                <input
+                type="text"
+                id="docPage"
+                name="docPage"
+                required
+                pattern="[A-Za-z0-9\s/_-]{3,100}"
+                placeholder="e.g., Getting Started">
+            </section><br>
+
+            <section>
+                <label for="rating">Overall Rating</label>
+                <select id="rating" name="rating" required>
+                <option value="">Select a rating</option>
+                <option value="5">Excellent</option>
+                <option value="4">Good</option>
+                <option value="3">Average</option>
+                <option value="2">Poor</option>
+                <option value="1">Very Poor</option>
+                </select>
+            </section><br>
+
+            <section>
+                <label for="feedback">Feedback</label>
+                <textarea
+                id="feedback"
+                name="feedback"
+                rows="6"
+                required
+                minlength="20"
+                maxlength="1000"
+                placeholder="Tell us about your experience..."></textarea>
+            </section><br>
+
+            <button type="submit">Submit Feedback</button>
+
+            </fieldset>
+
+        </form>
+
+    </aside><br>
+
+    <aside>
+        <nav>
+        <h2>Additional Resources</h2>
+        <p>If you want more advanced git commands,
+        <a href="https://medium.com/@morepravin1989/deep-sectione-into-advanced-git-commands-4b3fb48c7fe3">click here</a></p>
+        <p>My Github is also here, username:
+        <a href="https://github.com/jeremiaholadele8">jeremiaholadele8</a></p>
+        </nav>
+    </aside>
+    
+    <footer>
+        <p>© 2026 Jeremiah Oladele 300L Comp Sci</p>
+    </footer>
+</main>
+</html>
